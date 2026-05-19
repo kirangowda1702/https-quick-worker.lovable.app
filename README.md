@@ -1,0 +1,1 @@
+# https-quick-worker.lovable.app
